@@ -437,13 +437,11 @@ rule get_cds:
 
         mkdir -p {wildcards.o}/combined_zip_temp
 
-# Extract each zip into a subfolder named after the chunk
         for zip in {wildcards.o}/cds_batches/chunk_*.zip; do
             subfolder_name=$(basename "$zip" .zip)
             unzip -o -q "$zip" -d "{wildcards.o}/combined_zip_temp/$subfolder_name"
         done
 
-# Create the final combined zip file
         cd {wildcards.o}/combined_zip_temp
         zip -r {output} ./*
         cd ..

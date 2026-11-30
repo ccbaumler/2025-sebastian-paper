@@ -11,6 +11,10 @@ def main():
         help="Run accession used in filename (e.g. SRR1211428) without suffix. Will look for *_mapping_stats.tsv and *_average_coverage_stats.tsv"
     )
     p.add_argument(
+        "target_protein",
+        help="The target protein name used in filename schema"
+    )
+    p.add_argument(
         "-d", "--directory", default=None,
         help="The directory to look for *_mapping_stats.tsv and *_average_coverage_stats.tsv"
     )
@@ -25,6 +29,7 @@ def main():
 
     args = p.parse_args()
     run_a = args.run_accession
+    prot_a = args.target_protein
 
     if args.directory:
         try:
@@ -38,8 +43,8 @@ def main():
         except ValueError:
             raise ValueError("Basename must be of the form SRRxxxxxxx")
  
-    map_file = f"{base}_mapping_stats.tsv"
-    cov_file = f"{base}_average_coverage_stats.tsv"
+    map_file = f"{base}.x.{prot_a}_mapping_stats.tsv"
+    cov_file = f"{base}.x.{prot_a}_average_coverage_stats.tsv"
 
     if not os.path.isfile(map_file):
         raise FileNotFoundError(f"Mapping stats file not found: {map_file}")
@@ -58,14 +63,12 @@ def main():
     df = df.select(["contig", "run"] + [col for col in df.columns if col not in {"contig", "run"}])
 
     if df.is_empty():
-        # Create a new DataFrame with one row
         new_row = pl.DataFrame({
             "contig": ["None"],
             "run": [run_a],
             **{col: [0] for col in df.columns if col not in {"contig", "run"}}
         })
 
-        # Assign the new DataFrame
         df = new_row
     df = df.drop('length_right')
     print(df)

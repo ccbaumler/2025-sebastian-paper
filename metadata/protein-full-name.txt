@@ -1,0 +1,41 @@
+tartrate dehydratase
+fumarate hydratase
+lysine decarboxylase
+polyamine export protein
+ribosomal protein S2
+ribosomal protein S10
+50S ribosomal subunit protein L1
+50S ribosomal subunit protein L22
+50S ribosomal subunit protein L4
+50S ribosomal subunit protein L2
+30S ribosomal subunit protein S9
+50S ribosomal subunit protein L3
+50S ribosomal subunit protein L14
+30S ribosomal subunit protein S5
+30S ribosomal subunit protein S19
+30S ribosomal subunit protein S7
+50S ribosomal subunit protein L16
+30S ribosomal subunit protein S13
+50S ribosomal subunit protein L15
+50S ribosomal subunit protein L25
+50S ribosomal subunit protein L6
+50S ribosomal subunit protein L11
+50S ribosomal subunit protein L5
+30S ribosomal subunit protein S12
+50S ribosomal subunit protein L29
+30S ribosomal subunit protein S3
+30S ribosomal subunit protein S11
+50S ribosomal subunit protein L10
+30S ribosomal subunit protein S8
+50S ribosomal subunit protein L18
+30S ribosomal subunit protein S15
+30S ribosomal subunit protein S17
+50S ribosomal subunit protein L13
+50S ribosomal subunit protein L24
+30S ribosomal subunit protein S1
+tRNA pseudouridine synthase
+translation initiation factor IF-2 infb
+phenylalanyl-tRNA ligase subunit beta
+phenylalanyl-tRNA ligase subunit alpha
+Porphobilinogen deaminase
+ribonuclease HII
